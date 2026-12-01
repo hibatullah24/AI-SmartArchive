@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.sqlite*
+search_index*/
+temp_*
+doc/
+government_corpus.txt
+sample_10pages.pdf
+*.ipynb
+.ipynb_checkpoints/

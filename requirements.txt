@@ -1,0 +1,13 @@
+streamlit
+numpy
+pdf2image
+Pillow
+paddleocr<3
+paddlepaddle
+pyspellchecker
+Whoosh
+transformers
+torch
+python-docx
+openpyxl
+requests
